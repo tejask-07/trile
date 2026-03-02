@@ -1,0 +1,17 @@
+# Build folders
+build/
+bin/
+obj/
+out/
+game/
+
+# Compiled files
+*.o
+*.obj
+*.exe
+*.out
+*.app
+
+# VSCode
+.vscode/
+
